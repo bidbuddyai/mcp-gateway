@@ -1,0 +1,7 @@
+{
+  "serverUrl": "https://YOUR_DOMAIN/mcp",
+  "headers": {
+    "Authorization": "Bearer YOUR_BEARER_TOKEN"
+  },
+  "machineId": "MACHINE_ID"
+}

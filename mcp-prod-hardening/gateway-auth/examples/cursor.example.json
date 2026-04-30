@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "gateway": {
+      "url": "https://YOUR_DOMAIN/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_BEARER_TOKEN"
+      }
+    }
+  }
+}

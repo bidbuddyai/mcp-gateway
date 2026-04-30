@@ -1,0 +1,19 @@
+{
+  "users": [
+    {
+      "userId": "default",
+      "displayName": "Default User",
+      "allowedMachineIds": [
+        "example-linux-workstation"
+      ],
+      "allowedToolFamilies": [
+        "machines",
+        "filesystem",
+        "shell"
+      ],
+      "shellAllowed": true,
+      "writeAllowed": true,
+      "deleteAllowed": false
+    }
+  ]
+}

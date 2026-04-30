@@ -1,0 +1,19 @@
+YOUR_DOMAIN {
+    @authorized {
+        path /mcp*
+        header Authorization "Bearer REPLACE_WITH_LONG_RANDOM_TOKEN"
+    }
+
+    handle @authorized {
+        reverse_proxy 127.0.0.1:37373
+    }
+
+    @mcp path /mcp*
+    handle @mcp {
+        respond "Unauthorized" 401
+    }
+
+    handle {
+        respond "Not Found" 404
+    }
+}

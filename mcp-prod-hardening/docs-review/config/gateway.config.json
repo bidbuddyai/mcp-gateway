@@ -1,0 +1,16 @@
+{
+  "gatewayEnabled": false,
+  "gatewayHost": "127.0.0.1",
+  "gatewayPort": 37373,
+  "publicBaseUrl": "",
+  "clientAuthRequired": true,
+  "clientTokens": [],
+  "enrollmentEnabled": false,
+  "enrollmentTokens": [],
+  "nodeConnectorTransport": "websocket",
+  "tokenStorage": "config",
+  "auditLogPath": "logs/gateway-audit.jsonl",
+  "requireMachineId": false,
+  "allowAnonymousMachines": false,
+  "exposeAdminApi": false
+}

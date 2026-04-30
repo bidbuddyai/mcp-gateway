@@ -1,0 +1,36 @@
+{
+  "gatewayEnabled": false,
+  "gatewayHost": "127.0.0.1",
+  "gatewayPort": 37373,
+  "publicBaseUrl": "",
+  "clientAuthRequired": true,
+  "clientTokens": [
+    {
+      "tokenId": "default-client",
+      "token": "REPLACE_WITH_LONG_RANDOM_CLIENT_BEARER_TOKEN",
+      "allowedUsers": [
+        "default"
+      ]
+    }
+  ],
+  "enrollmentEnabled": false,
+  "enrollmentTokens": [
+    {
+      "tokenId": "default-enrollment",
+      "token": "REPLACE_WITH_LONG_RANDOM_ENROLLMENT_TOKEN",
+      "allowedMachineIds": [
+        "example-linux-workstation"
+      ],
+      "allowedUsers": [
+        "default"
+      ]
+    }
+  ],
+  "nodeConnectorTransport": "websocket",
+  "tokenStorage": "config",
+  "auditLogPath": "logs/gateway-audit.jsonl",
+  "machineRegistryPath": "config/machines.json",
+  "requireMachineId": true,
+  "allowAnonymousMachines": false,
+  "exposeAdminApi": false
+}

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "shell-fs-hub": {
+      "url": "https://YOUR_DOMAIN/mcp",
+      "headers": {
+        "Authorization": "Bearer REPLACE_WITH_LONG_RANDOM_TOKEN"
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "shell-fs-hub-local": {
+      "url": "http://127.0.0.1:37373/mcp"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "gatewayEnabled": false,
+  "gatewayHost": "127.0.0.1",
+  "gatewayPort": 37373,
+  "publicBaseUrl": "https://${YOUR_DOMAIN}",
+  "clientAuthRequired": true,
+  "clientTokens": [
+    {
+      "tokenId": "default-client",
+      "token": "${MCP_CLIENT_TOKEN}",
+      "allowedUsers": [
+        "default"
+      ]
+    }
+  ],
+  "enrollmentEnabled": false,
+  "enrollmentTokens": [
+    {
+      "tokenId": "default-enrollment",
+      "token": "${MCP_AGENT_TOKEN}",
+      "allowedMachineIds": [
+        "${MCP_MACHINE_ID}"
+      ]
+    }
+  ],
+  "nodeConnectorTransport": "websocket",
+  "tokenStorage": "config",
+  "auditLogPath": "logs/gateway-audit.jsonl",
+  "requireMachineId": true,
+  "allowAnonymousMachines": false,
+  "exposeAdminApi": false
+}

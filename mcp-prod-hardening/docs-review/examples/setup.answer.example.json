@@ -1,0 +1,19 @@
+{
+  "mode": "local",
+  "installDir": "__AUTO__",
+  "machineId": "example-linux-workstation",
+  "machineDisplayName": "Example Linux Workstation",
+  "allowedPaths": "defaults",
+  "deniedPaths": "defaults",
+  "shellEnabled": true,
+  "shell": "__AUTO__",
+  "commandSafetyLevel": "conservative",
+  "enrollWithGateway": false,
+  "gatewayUrl": "",
+  "enrollmentToken": "",
+  "configureReverseProxy": false,
+  "domain": "YOUR_DOMAIN",
+  "proxy": "none",
+  "installService": false,
+  "runSmokeTest": false
+}

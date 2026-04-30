@@ -1,0 +1,18 @@
+{
+  "installDir": "/opt/mcp-shell-filesystem-hub",
+  "hostOs": "linux",
+  "mode": "local",
+  "runtimeUser": "chase",
+  "userHome": "/home/chase",
+  "workspaceDir": "/tmp/mcp-workspace",
+  "hubHost": "127.0.0.1",
+  "hubPort": 37373,
+  "publicBaseUrl": "",
+  "logLevel": "info",
+  "serviceManager": "systemd",
+  "transport": "sse-or-streamable-http",
+  "enableLocalMcp": true,
+  "enableGatewayEnrollment": false,
+  "machineId": "example-linux-workstation",
+  "machineDisplayName": "Example Linux Workstation"
+}

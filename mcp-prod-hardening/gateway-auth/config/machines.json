@@ -1,0 +1,23 @@
+{
+  "machines": [
+    {
+      "machineId": "example-linux-workstation",
+      "displayName": "Example Linux Workstation",
+      "os": "linux",
+      "hostname": "chase-dell-ubuntu",
+      "status": "local-generated",
+      "capabilities": [
+        "filesystem",
+        "shell"
+      ],
+      "policyFile": "config/access-policy.json",
+      "lastSeen": null,
+      "allowedUsers": [
+        "default"
+      ],
+      "registeredAt": "2026-04-25T00:00:00.000Z",
+      "updatedAt": "2026-04-25T00:00:00.000Z",
+      "enrollmentTokenId": "default-enrollment"
+    }
+  ]
+}

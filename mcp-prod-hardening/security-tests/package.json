@@ -1,0 +1,35 @@
+{
+  "name": "mcp-shell-filesystem-hub",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/policy-filesystem-server.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "bash scripts/check.sh",
+    "start": "bash scripts/start.sh",
+    "smoke-test": "bash scripts/smoke-test.sh",
+    "policy-check": "bash scripts/policy-check.sh",
+    "policy-test": "bash scripts/policy-test.sh",
+    "gateway-test": "bash scripts/gateway-test.sh",
+    "doctor": "bash scripts/doctor.sh",
+    "setup": "node scripts/setup-wizard.mjs",
+    "transport-test": "bash scripts/transport-test.sh",
+    "connector-test": "bash scripts/connector-test.sh",
+    "security-test": "bash scripts/security-test.sh",
+    "machine-node": "node dist/machine-node.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.29.0",
+    "mcp-hub": "4.2.1",
+    "minimatch": "10.2.5",
+    "super-shell-mcp": "2.0.15",
+    "ws": "8.20.0",
+    "zod": "4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "@types/ws": "8.18.1",
+    "typescript": "6.0.3"
+  }
+}

@@ -1,0 +1,15 @@
+[Unit]
+Description=MCP Shell Filesystem Hub
+After=network.target
+
+[Service]
+Type=simple
+User=${MCP_RUNTIME_USER}
+WorkingDirectory=${MCP_INSTALL_DIR}
+EnvironmentFile=${MCP_INSTALL_DIR}/.env
+ExecStart=${MCP_INSTALL_DIR}/scripts/start.sh
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,24 @@
+{
+  "installDir": "${MCP_INSTALL_DIR}",
+  "hostOs": "${HOST_OS}",
+  "mode": "local",
+  "runtimeUser": "${MCP_RUNTIME_USER}",
+  "userHome": "${USER_HOME}",
+  "workspaceDir": "${MCP_WORKSPACE}",
+  "hubHost": "127.0.0.1",
+  "hubPort": 37373,
+  "publicBaseUrl": "https://${YOUR_DOMAIN}",
+  "logLevel": "info",
+  "serviceManager": "auto",
+  "serviceName": "${MCP_SERVICE_NAME}",
+  "serviceLabel": "${MCP_SERVICE_LABEL}",
+  "serviceDescription": "${MCP_SERVICE_DESCRIPTION}",
+  "transport": "sse-or-streamable-http",
+  "enableLocalMcp": true,
+  "enableGatewayEnrollment": false,
+  "machineId": "${MCP_MACHINE_ID}",
+  "machineDisplayName": "${MCP_MACHINE_DISPLAY_NAME}",
+  "notes": [
+    "Example values are placeholders. Run scripts/setup-wizard.mjs to generate local config."
+  ]
+}

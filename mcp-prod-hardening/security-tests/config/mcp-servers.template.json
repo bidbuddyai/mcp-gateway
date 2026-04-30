@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "shell": {
+      "command": "${MCP_INSTALL_BIN}/super-shell-mcp",
+      "args": [],
+      "env": {
+        "CUSTOM_SHELL": "${CUSTOM_SHELL}",
+        "SUPER_SHELL_USE_SHELL": "${SUPER_SHELL_USE_SHELL}",
+        "SUPER_SHELL_COMMAND_TIMEOUT": "${SUPER_SHELL_COMMAND_TIMEOUT}"
+      }
+    },
+    "filesystem": {
+      "command": "node",
+      "args": ["${MCP_INSTALL_DIR}/dist/policy-filesystem-server.js"],
+      "env": {
+        "ACCESS_POLICY_FILE": "${ACCESS_POLICY_FILE}",
+        "FS_BASE_DIRECTORY": "${FS_BASE_DIRECTORY}",
+        "MCP_TRANSPORT_TYPE": "stdio",
+        "MCP_LOG_LEVEL": "info",
+        "HOST_OS": "${HOST_OS}"
+      }
+    }
+  }
+}

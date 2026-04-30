@@ -1,0 +1,16 @@
+{
+  "url": "https://your-public-domain.com/mcp",
+  "auth": {
+    "type": "oauth2",
+    "note": "Use OAuth-compatible auth for production ChatGPT custom connectors. Bearer-token reverse proxy auth may be useful for other MCP clients but must be validated against ChatGPT before claiming support."
+  },
+  "headers": {
+    "X-Machine-ID": "YOUR_MACHINE_ID"
+  },
+  "requirements": [
+    "public HTTPS endpoint",
+    "trusted CA-signed certificate",
+    "remote server, not localhost",
+    "OAuth-compatible private-server auth for production/private connectors"
+  ]
+}

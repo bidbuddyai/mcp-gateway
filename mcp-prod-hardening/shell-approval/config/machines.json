@@ -1,0 +1,20 @@
+{
+  "machines": [
+    {
+      "machineId": "example-linux-workstation",
+      "displayName": "Example Linux Workstation",
+      "os": "linux",
+      "hostname": "chase-dell-ubuntu",
+      "status": "local-generated",
+      "capabilities": [
+        "filesystem",
+        "shell"
+      ],
+      "policyFile": "config/access-policy.json",
+      "lastSeen": null,
+      "allowedUsers": [
+        "default"
+      ]
+    }
+  ]
+}
